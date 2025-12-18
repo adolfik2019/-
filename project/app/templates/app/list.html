@@ -1,0 +1,11 @@
+<h1>Список</h1>
+
+<ul>
+  {% for item in items %}
+    <li>
+      <a href="{% url 'detail' item.id %}">
+        {{ item.title }}
+      </a>
+    </li>
+  {% endfor %}
+</ul>
